@@ -1,0 +1,233 @@
+<!-- ======================= index.html (Home) ======================= -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Personal Course Organizer - Home</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+    <h1>Personal Course Organizer</h1>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="courses.html">My Courses</a>
+        <a href="add-course.html">Add Course</a>
+        <a href="contact.html">Contact Us</a>
+    </nav>
+</header>
+
+<main>
+    <section>
+        <h2>Welcome</h2>
+        <p>This website helps you organize your courses easily.</p>
+    </section>
+</main>
+
+<footer>
+    <p>© 2026 Personal Course Organizer</p>
+</footer>
+</body>
+</html>
+
+
+<!-- ======================= courses.html ======================= -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Courses</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+    <h1>My Courses</h1>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="courses.html">My Courses</a>
+        <a href="add-course.html">Add Course</a>
+        <a href="contact.html">Contact Us</a>
+    </nav>
+</header>
+
+<main>
+    <section>
+        <table>
+            <tr>
+                <th>Course Name</th>
+                <th>Instructor</th>
+                <th>Hours</th>
+            </tr>
+            <tr><td>HTML Basics</td><td>Ahmed</td><td>10</td></tr>
+            <tr><td>CSS Fundamentals</td><td>Sara</td><td>12</td></tr>
+            <tr><td>JavaScript Intro</td><td>Ali</td><td>15</td></tr>
+            <tr><td>Python Basics</td><td>Omar</td><td>20</td></tr>
+            <tr><td>Database</td><td>Mona</td><td>18</td></tr>
+        </table>
+    </section>
+</main>
+
+<footer>
+    <p>© 2026 Personal Course Organizer</p>
+</footer>
+</body>
+</html>
+
+
+<!-- ======================= add-course.html ======================= -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Add Course</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+    <h1>Add Course</h1>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="courses.html">My Courses</a>
+        <a href="add-course.html">Add Course</a>
+        <a href="contact.html">Contact Us</a>
+    </nav>
+</header>
+
+<main>
+    <section>
+        <form>
+            <label>Course Name:</label>
+            <input type="text"><br>
+
+            <label>Instructor:</label>
+            <input type="text"><br>
+
+            <label>Credit Hours:</label>
+            <input type="number"><br>
+
+            <label>Notes:</label>
+            <textarea></textarea><br>
+
+            <button type="submit">Add Course</button>
+        </form>
+    </section>
+</main>
+
+<footer>
+    <p>© 2026 Personal Course Organizer</p>
+</footer>
+</body>
+</html>
+
+
+<!-- ======================= contact.html ======================= -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+    <h1>Contact Us</h1>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="courses.html">My Courses</a>
+        <a href="add-course.html">Add Course</a>
+        <a href="contact.html">Contact Us</a>
+    </nav>
+</header>
+
+<main>
+    <section>
+        <p>Email: example@email.com</p>
+        <p>Phone: 01000000000</p>
+    </section>
+</main>
+
+<footer>
+    <p>© 2026 Personal Course Organizer</p>
+</footer>
+</body>
+</html>
+
+
+<!-- ======================= style.css ======================= -->
+body {
+    font-family: Arial;
+    margin: 0;
+    background-color: #f4f4f4;
+}
+
+header {
+    background-color: #333;
+    color: white;
+    padding: 10px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    margin: 10px;
+    text-decoration: none;
+}
+
+nav a:hover {
+    color: yellow;
+}
+
+main {
+    padding: 20px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th, td {
+    border: 1px solid black;
+    padding: 10px;
+    text-align: center;
+}
+
+tr:hover {
+    background-color: #ddd;
+}
+
+form input, form textarea {
+    width: 100%;
+    margin: 5px 0;
+    padding: 8px;
+}
+
+button {
+    padding: 10px;
+    background-color: #333;
+    color: white;
+    border: none;
+}
+
+button:hover {
+    background-color: #555;
+}
+
+footer {
+    text-align: center;
+    padding: 10px;
+    background-color: #333;
+    color: white;
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+    nav a {
+        display: block;
+        margin: 5px 0;
+    }
+}
